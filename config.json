@@ -1,21 +1,34 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
-    "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
+    "name": "이준형 부동산",
+    "ceo": "이준형",
+    "position": "이준형",
+    "phone": "032-123-1234",
+    "mobile": "010-7599-9156",
+    "regNo": "12345-1234-12345",
     "bizNo": "",
-    "address": "",
+    "address": "인천시 검단구 당하동 123-4",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
     "logo": "",
     "photo": ""
   },
-  "area": "",
+  "area": "당하동",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "28260",
+      "name": "인천 서구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "당하",
+      "code": "28260",
+      "dongs": [
+        "당하동"
+      ]
+    }
+  ]
 }
